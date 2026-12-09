@@ -47,7 +47,7 @@ tr:last-child td{border-bottom:none}tr:hover td{background:rgba(255,255,255,.02)
 <body>
 <header>
   <h1>Radar Lab<span class="beta">BETA</span></h1>
-  <div class="meta">2026-12-09 23:11 UTC &nbsp;|&nbsp; <a href="engine_edge_dashboard.html">&larr; Engine Edge Lab</a></div>
+  <div class="meta">2026-12-09 23:16 UTC &nbsp;|&nbsp; <a href="engine_edge_dashboard.html">&larr; Engine Edge Lab</a></div>
 </header>
 <div class="container">
   <p class="intro">
@@ -59,22 +59,22 @@ tr:last-child td{border-bottom:none}tr:hover td{background:rgba(255,255,255,.02)
   </p>
   <div class="summary-grid c4">
   <div><span class="big ">561</span><span class="lbl">Zone emesse</span></div>
-  <div><span class="big ">558</span><span class="lbl">Chiuse</span></div>
-  <div><span class="big pos">1.994</span><span class="lbl">MFE medio (ATR)</span></div>
-  <div><span class="big neg">1.919</span><span class="lbl">MAE medio (ATR)</span></div>
+  <div><span class="big ">559</span><span class="lbl">Chiuse</span></div>
+  <div><span class="big pos">1.993</span><span class="lbl">MFE medio (ATR)</span></div>
+  <div><span class="big neg">1.916</span><span class="lbl">MAE medio (ATR)</span></div>
 </div><div class="card"><div class="ch">Per Asset</div>
   <div class="table-scroll"><table><thead><tr>
     <th>Asset</th><th>Emesse</th><th>Chiuse</th><th>MFE atr</th><th>MAE atr</th><th>Candele al MFE</th>
   </tr></thead><tbody><tr><td><strong>BTC_USDT</strong></td>
-  <td class="mono">418</td><td class="mono">416</td>
-  <td class="mono"><span class="pos">+2.051</span></td><td class="mono"><span class="neg">1.982</span></td>
-  <td class="mono">16.52</td></tr><tr><td><strong>XAU_USD</strong></td>
+  <td class="mono">418</td><td class="mono">417</td>
+  <td class="mono"><span class="pos">+2.049</span></td><td class="mono"><span class="neg">1.978</span></td>
+  <td class="mono">16.546</td></tr><tr><td><strong>XAU_USD</strong></td>
   <td class="mono">143</td><td class="mono">142</td>
   <td class="mono"><span class="pos">+1.827</span></td><td class="mono"><span class="neg">1.735</span></td>
   <td class="mono">15.036</td></tr></tbody></table></div></div><div class="card"><div class="ch">Ipotesi velocità — rimbalzo per fascia di impulso</div>
   <div class="table-scroll"><table><thead><tr>
     <th>Velocità impulso</th><th>N</th><th>MFE atr</th><th>MAE atr</th>
-  </tr></thead><tbody><tr><td>sotto soglia (< 0.6) ⚠</td><td class="mono">0</td><td class="empty" colspan="2" style="text-align:left">nessun dato</td></tr><tr><td>normale (0.6–0.8)</td><td class="mono">391</td><td class="mono"><span class="pos">+1.898</span></td><td class="mono"><span class="neg">1.939</span></td></tr><tr><td>veloce (0.8–1.0)</td><td class="mono">115</td><td class="mono"><span class="pos">+2.331</span></td><td class="mono"><span class="neg">1.845</span></td></tr><tr><td>molto veloce (≥ 1.0)</td><td class="mono">36</td><td class="mono"><span class="pos">+1.584</span></td><td class="mono"><span class="neg">2.011</span></td></tr></tbody></table></div>
+  </tr></thead><tbody><tr><td>sotto soglia (< 0.6) ⚠</td><td class="mono">0</td><td class="empty" colspan="2" style="text-align:left">nessun dato</td></tr><tr><td>normale (0.6–0.8)</td><td class="mono">391</td><td class="mono"><span class="pos">+1.898</span></td><td class="mono"><span class="neg">1.939</span></td></tr><tr><td>veloce (0.8–1.0)</td><td class="mono">116</td><td class="mono"><span class="pos">+2.323</span></td><td class="mono"><span class="neg">1.83</span></td></tr><tr><td>molto veloce (≥ 1.0)</td><td class="mono">36</td><td class="mono"><span class="pos">+1.584</span></td><td class="mono"><span class="neg">2.011</span></td></tr></tbody></table></div>
   <div class="note">Se il radar ha edge sulla velocità, le fasce più veloci mostrano un MFE medio più alto.
   Numeri sotto 30 campioni sono provvisori: rumore, non conclusioni.</div></div><div class="card"><div class="ch">WR Reale — SL 1 ATR vs TP 2 ATR (chi arriva primo)</div>
   <div class="summary-grid c5" style="border:none;margin:0">
@@ -104,16 +104,16 @@ tr:last-child td{border-bottom:none}tr:hover td{background:rgba(255,255,255,.02)
   Breakeven a 33.3% WR. Zone senza tocco di nessuno dei due non sono conteggiate.</div></div><div class="card"><div class="ch">Gestione — TP target / BE / lascia-correre</div>
   <div class="summary-grid c4" style="border:none;margin:0">
     <div><span class="big pos">35.8%</span><span class="lbl">zone che colpiscono il TP (2 ATR)</span></div>
-    <div><span class="big ">200</span><span class="lbl">TP colpiti su 558</span></div>
-    <div><span class="big ">59.1%</span><span class="lbl">che raggiungono il BE</span></div>
+    <div><span class="big ">200</span><span class="lbl">TP colpiti su 559</span></div>
+    <div><span class="big ">59.2%</span><span class="lbl">che raggiungono il BE</span></div>
     <div><span class="big pos">2.33</span><span class="lbl">respiro OLTRE il TP (ATR)</span></div>
   </div>
   <div class="note">Il numero chiave e' l'ultimo: quanto il respiro continua <strong>oltre</strong> il TP target (2 ATR).
   Se e' alto, il trailing batteva il target secco. Se e' ~0, chiudere a 2 ATR bastava.
   Tutti i livelli sono registrati: nulla viene chiuso, si misura solo cosa fa il prezzo.</div></div><div class="card"><div class="ch">Stop Loss — equilibrio respiro/stop</div>
   <div class="summary-grid c4" style="border:none;margin:0">
-    <div><span class="big warn">56.1%</span><span class="lbl">zone che toccano lo stop</span></div>
-    <div><span class="big ">313</span><span class="lbl">tocchi su 558</span></div>
+    <div><span class="big warn">56.0%</span><span class="lbl">zone che toccano lo stop</span></div>
+    <div><span class="big ">313</span><span class="lbl">tocchi su 559</span></div>
     <div><span class="big pos">26.5%</span><span class="lbl">di cui rimbalza dopo (≥1 ATR)</span></div>
     <div><span class="big ">83</span><span class="lbl">respiro recuperato</span></div>
   </div>
